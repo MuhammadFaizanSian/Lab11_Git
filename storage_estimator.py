@@ -16,6 +16,6 @@ transfer_minutes = transfer_seconds / 60
 print("\n----- Storage Estimation Report -----")
 print(f"Student: {student_name}")
 print(f"Total storage (MB): {total_mb:.2f}")
-print(f"Approx. total storage (GB): {total_gb:.2f}")
+print(f"GB Conversion: {total_mb:.2f} MB / 1024 = {total_gb:.2f} GB")
 print(f"Ideal transfer time (seconds): {transfer_seconds:.2f}")
 print(f"Ideal transfer time (minutes): {transfer_minutes:.2f}")
