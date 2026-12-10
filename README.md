@@ -1,5 +1,4 @@
 # Storage Estimator - Main Version
-# Storage Estimator
 
 ## Project Purpose
 This Python program estimates the total storage required for multiple files and calculates the ideal time required to upload them.
