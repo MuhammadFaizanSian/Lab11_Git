@@ -1,4 +1,4 @@
-
+# Storage estimator project 
 # Taking input data
 student_name = input("Enter your name: ")
 file_count = int(input("Enter number of files: "))
